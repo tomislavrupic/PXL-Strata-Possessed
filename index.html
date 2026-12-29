@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PXL Strata Possessed — Possessed Plugins 003 · Pixel Records</title>
+  <meta name="description" content="A two-stage mastering compressor for Mac. Shape a mix with optical and discrete compression, then drive the TX-02 transformer by dragging the glass.">
+  <link rel="canonical" href="https://tomislavrupic.github.io/PXL-Strata-Possessed/">
+  <meta property="og:url" content="https://tomislavrupic.github.io/PXL-Strata-Possessed/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="PXL Strata · Possessed Plugins 003">
+  <meta property="og:description" content="Two stages of compression, three transformer colours. Watch the valves light up with the music and try Strata on your Mac.">
+  <meta property="og:image" content="https://tomislavrupic.github.io/PXL-Strata-Possessed/media/Strata.png">
+  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="736">
+  <meta property="og:image:alt" content="PXL Strata with the illuminated TX-02 transformer between the optical and discrete meters">
+  <meta name="twitter:image" content="https://tomislavrupic.github.io/PXL-Strata-Possessed/media/Strata.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#09090c">
+  <link rel="icon" href="media/strata.svg">
+  <link rel="preload" href="media/Display.ttf" as="font" type="font/ttf" crossorigin>
+  <script>try{if(localStorage.strataTheme==='light')document.documentElement.dataset.theme='light'}catch{}</script>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="player.js"></script>
+  <noscript><style>#play,.transport,.tour,#detail,.lens,#theme{display:none!important}</style></noscript>
+</head>
+<body id="top">
+<svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="brand" viewBox="0 0 54 24"><path fill="currentColor" stroke="none" d="M0 24 11 0h11L11 24zm16 0L27 0h11L27 24zm16 0L43 0h11L43 24z"/></symbol>
+  <symbol id="start" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M5 3.6a1 1 0 0 1 1.53-.85l14 8.4a1 1 0 0 1 0 1.7l-14 8.4A1 1 0 0 1 5 20.4Z"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="5" stroke-linecap="butt" d="M7.5 3v18m9-18v18"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M4 16v5h16v-5"/></symbol>
+  <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.3"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></symbol>
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M21 13A9 9 0 1 1 11 3a8 8 0 0 0 10 10Z"/></symbol>
+  <symbol id="headphones" viewBox="0 0 24 24"><path d="M3 16v-4a9 9 0 0 1 18 0v4M3 13h4v8H5a2 2 0 0 1-2-2zm18 0h-4v8h2a2 2 0 0 0 2-2z"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+  <symbol id="loop" viewBox="0 0 24 24"><path d="M2 12a6 6 0 0 1 6-6h11l-3-3m3 3-3 3m6 3a6 6 0 0 1-6 6H5l3 3m-3-3 3-3"/></symbol>
+</svg>
+<header class="wrap">
+  <a class="brand" href="https://tomislav-rupic.com/" aria-label="Pixel Records home"><svg aria-hidden="true"><use href="#brand"/></svg>PIXEL RECORDS</a>
+  <nav aria-label="Main"><a href="#instrument">Explore</a><a href="#install">Install</a>
+    <a class="gh" href="https://github.com/tomislavrupic/PXL-Strata-Possessed">GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
+    <button id="theme" type="button" aria-label="Toggle light mode"><svg aria-hidden="true"><use class="dark-only" href="#sun"/><use class="light-only" href="#moon"/></svg></button>
+  </nav>
+</header>
+<main>
+  <section class="hero" aria-labelledby="title">
+    <div class="wrap stage">
+      <div class="intro">
+        <a class="kicker collection" href="#series">
+          <svg aria-hidden="true" class="layers" viewBox="0 0 32 32" style="stroke-width:3.3;stroke-linecap:butt"><path stroke="#ff7036" d="M3 12 16 6l13 6"/><path stroke="#ffc376" d="M3 19 16 13l13 6"/><path stroke="#8eb8ff" d="M3 26 16 20l13 6"/></svg>
+          Possessed Plugins <span class="edition">003</span>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg>
+        </a>
+        <h1 id="title"><span class="sr">PXL </span>STRATA<span class="sr"> Possessed</span></h1>
+        <p class="lead">Two stages of compression. Three transformer colours. Drag the glass to drive the core.</p>
+        <div class="actions">
+          <a class="button primary" id="download" href="https://github.com/tomislavrupic/PXL-Strata-Possessed/releases/download/v0.3.1/PXL-Strata-Possessed-0.3.1-Apple-Silicon.dmg"><svg aria-hidden="true"><use href="#down"/></svg>Download for Mac</a>
+          <button type="button" class="button play" id="play" aria-controls="demo"><svg aria-hidden="true"><use href="#start"/></svg><span>Play demo</span></button>
+        </div>
+        <p class="spec">Apple Silicon <b>·</b> macOS 12+ <b>·</b> AU / VST3</p>
+        <p id="filmError" role="status" hidden>Playback unavailable. <a href="media/Strata-Possessed-0.3.1.mp4">Open the MP4 directly ↗</a></p>
+      </div>
+      <div class="screen" id="watch">
+        <div class="film">
+          <video id="demo" playsinline controls width="1200" height="736" preload="none" poster="media/Strata.png" aria-label="Strata playing a stereo instrumental through Drum Press" aria-describedby="description">
+            <source src="media/Strata-Possessed-0.3.1.mp4" type="video/mp4">
+            <a href="media/Strata-Possessed-0.3.1.mp4">Open demo in a video player</a>
+          </video>
+        </div>
+        <div class="transport">
+          <span class="micro track"><svg aria-hidden="true"><use href="#headphones"/></svg> Drum Press</span>
+          <div class="scrub">
+            <span class="wave"></span><span class="wave lit"></span><span class="needle"></span>
+            <input id="seek" type="range" min="0" max="10.5" step="0.05" value="0" aria-label="Demo position">
+          </div>
+          <span class="micro"><time id="elapsed">0:00</time><span class="length"> / 0:10.5</span></span>
+          <button id="repeat" aria-label="Loop demo" title="Loop demo" aria-pressed="false"><svg aria-hidden="true"><use href="#loop"/></svg></button>
+          <button id="full" aria-label="Full screen video" title="Full screen"><svg aria-hidden="true"><use href="#expand"/></svg></button>
+        </div>
+        <p class="sr" id="description">The left needle responds to the body of each hit. The right needle catches peaks. Watch both pairs of lamps warm up as the compressor works.</p>
+      </div>
+    </div>
+  </section>
+  <section id="instrument" class="wrap split" aria-labelledby="instrumentTitle">
+    <div>
+      <p class="kicker"><svg aria-hidden="true"><use href="#headphones"/></svg> Mastering compressor</p>
+      <h2 id="instrumentTitle">Follow the signal.</h2>
+      <p class="explain">The optical stage shapes the body of a sound. The discrete stage catches peaks. Both feed a TX-02 transformer.</p>
+      <div class="tour" role="group" aria-label="Explore the controls">
+        <button data-detail="0" aria-pressed="true"><i></i>Optical</button>
+        <button data-detail="1" aria-pressed="false"><i></i>Discrete</button>
+        <button data-detail="2" aria-pressed="false"><i></i>TX-02</button>
+      </div>
+      <p class="explain" id="detail" aria-live="polite">Start with Silk Bus. Lower Threshold until the left needle shows about 1&nbsp;dB of gain reduction on sustained notes. Listen to how the level comes back as you turn Recovery.</p>
+    </div>
+    <figure class="lens">
+      <div class="detailCrop"><img src="media/Strata.png" width="1200" height="736" alt="The left meter and controls of the optical compressor"></div>
+      <figcaption class="micro"><span id="part">01 / Optical</span><span>Native editor</span></figcaption>
+    </figure>
+  </section>
+  <section id="install" class="wrap split" aria-labelledby="installTitle">
+    <div>
+      <p class="kicker"><svg aria-hidden="true"><use href="#brand"/></svg>Pixel Records <b>/</b> v0.3.1</p>
+      <h2 id="installTitle">PXL Strata Possessed</h2>
+      <p class="explain">For Apple Silicon Macs running macOS 12 or later. The signed, Apple-notarized disk image includes Audio Unit and VST3 effects for mono and stereo tracks.</p>
+      <a class="button primary" href="https://github.com/tomislavrupic/PXL-Strata-Possessed/releases/download/v0.3.1/PXL-Strata-Possessed-0.3.1-Apple-Silicon.dmg"><svg aria-hidden="true"><use href="#down"/></svg>Download for Mac</a>
+      <p class="spec"><a href="SHA256SUMS.txt">SHA-256</a> <b>·</b> <a href="https://github.com/tomislavrupic/PXL-Strata-Possessed/releases/tag/v0.3.1">Release notes ↗</a></p>
+    </div>
+    <div class="how">
+      <details open><summary>Install in your DAW</summary><p>Quit your host and open the DMG. In Finder press ⇧⌘G and paste the folder for your format. Copy the matching plug-in from the disk image. Create the folder if needed.</p>
+      <p>Audio Unit · PXL Strata Possessed.component<code>~/Library/Audio/Plug-Ins/Components/</code></p>
+      <p>VST3 · PXL Strata Possessed.vst3<code>~/Library/Audio/Plug-Ins/VST3/</code></p>
+      <p>Eject the disk image. Reopen your host and rescan if needed. Look for PXL Strata Possessed under Pixel Records.</p></details>
+      <details><summary>Try the demo settings</summary><p>Insert Strata on a drum loop. Pick Drum Press, switch on Motion and watch the copper wings open with the bass. The two small pairs of lamps show how hard each stage is working.</p><p>Use Output to match levels before checking Bypass. Turning Motion off leaves the audio and meters running.</p></details>
+      <details><summary>Compare transformers</summary><p>Choose Iron Only to hear just the transformer. Switch between Nickel, Iron and Steel at matched levels. Try Clean to bypass the core.</p><p><a href="https://github.com/tomislavrupic/PXL-Strata-Possessed/blob/main/Guide.md">Read the full guide ↗</a></p></details>
+    </div>
+  </section>
+  <nav class="wrap series" id="series" aria-label="More Possessed Plugins">
+    <a class="sibling parallax" href="https://tomislavrupic.github.io/PXL-Parallax/">
+      <span class="kicker">Possessed Plugins <span class="edition">001</span></span>
+      <span class="other">PXL Parallax <svg aria-hidden="true"><use href="#out"/></svg></span>
+      <span>Widen a mono track and move it around your head.</span>
+    </a>
+    <a class="sibling eclipse next" href="https://tomislavrupic.github.io/PXL-Eclipse/">
+      <span class="kicker">Possessed Plugins <span class="edition">002</span></span>
+      <span class="other">PXL Eclipse <svg aria-hidden="true"><use href="#out"/></svg></span>
+      <span>Play 24 planets. Turn a recording into a pattern.</span>
+    </a>
+  </nav>
+</main>
+<footer class="wrap"><span>© 2026 Pixel Records · Art by <a href="https://tomislav-rupic.com/">Tomislav Rupic ↗</a></span><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>

@@ -1,0 +1,32 @@
+PXL Strata Possessed 0.3.1
+Possessed Plugins 003 · Pixel Records
+
+Requires an Apple Silicon Mac running macOS 12 or later and an AU or VST3
+host. Use the native Apple Silicon version of your host.
+
+1. Quit your audio host. Open the downloaded disk image in Finder.
+2. Choose the format you use. Press Shift-Command-G in Finder and paste
+   the folder path below. Create the folder if needed.
+
+   Audio Unit (AUv2)
+   Copy PXL Strata Possessed.component into
+   ~/Library/Audio/Plug-Ins/Components/
+
+   VST3
+   Copy PXL Strata Possessed.vst3 into
+   ~/Library/Audio/Plug-Ins/VST3/
+
+3. If upgrading, first back up the previous Possessed plug-in outside
+   the folders your host scans. Keep only one copy of each format in
+   those folders. The original PXL Strata can remain installed.
+4. Eject the disk image. Reopen your host and rescan plug-ins if needed.
+5. Insert PXL Strata Possessed by Pixel Records on a mono or stereo track.
+   For a first listen, select Drum Press and turn Motion on.
+
+Read Guide.md for the two compressor stages and transformer controls.
+
+Demo and updates
+https://tomislavrupic.github.io/PXL-Strata-Possessed/
+
+Pixel Records · Tomislav Rupic
+https://tomislav-rupic.com/
